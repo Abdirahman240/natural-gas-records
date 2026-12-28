@@ -4,7 +4,11 @@ A Python program to view, add, edit, delete, sort and export natural gas product
 
 ## Run it
 
+You need Python 3.10 or newer and Git.
+
 ```
+git clone https://github.com/Abdirahman240/natural-gas-records
+cd natural-gas-records
 python main.py
 ```
 
