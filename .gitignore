@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*.csv
+!data/natural_gas_production.csv
