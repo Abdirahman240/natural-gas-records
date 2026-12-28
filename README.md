@@ -2,15 +2,12 @@
 
 A Python program to view, add, edit, delete, sort and export natural gas production data.
 
-## Run it
+## Try it
 
-You need Python 3.10 or newer and Git.
-
-```
-git clone https://github.com/Abdirahman240/natural-gas-records
-cd natural-gas-records
-python main.py
-```
+1. Install [Python](https://www.python.org/downloads/) 3.10 or newer. On Windows, tick **Add python.exe to PATH**.
+2. On this page, press the green **Code** button, then **Download ZIP**, and unzip it.
+3. Open a terminal in that folder and run `python main.py` (`python3 main.py` on Mac or Linux).
+4. Type a number from the menu and press Enter. Start with **8** to sort the records, then **1** to see them.
 
 ## Test it
 
